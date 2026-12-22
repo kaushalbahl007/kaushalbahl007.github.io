@@ -86,7 +86,7 @@ const apps = [
     store:'both', appId:'6850825242', pkg:'com.studio.photo_editor_app',
     email:'kaushalbahl007@gmail.com',
     mark:'✦', color:'#d68ba7', accent:'red',
-    icon:'',
+    icon:'/icons/lumina.png',
     shots:[
       '/shots/lumina/01_Hero_Edit_With_Light.jpg',
       '/shots/lumina/02_AI_Beauty_Glam.jpg',
