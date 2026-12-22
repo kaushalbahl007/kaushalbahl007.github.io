@@ -665,6 +665,54 @@ export const policies = {
       ]},
     ],
   },
+  'lumina': {
+    updated: 'December 23, 2026',
+    sections: [
+      { h: 'Privacy Policy', body: [
+        ['p', 'Benzene Studio operates Lumina Beauty Photo Editor ("Lumina" or the "App") for iOS and Android. This policy explains what information is handled when you use Lumina, including information processed on your device and by third-party services.'],
+        ['lab', 'Your photos stay on your device'],
+        ['p', 'Editing, filters, cutouts, retouching and portrait adjustments run locally on your device. Lumina does not require an account and does not upload, view or use your photos to train AI models. Projects, saved looks, cache and preferences are stored locally and are removed when you clear the app cache or uninstall the App.'],
+      ]},
+      { h: 'Device permissions', body: [
+        ['p', 'Lumina requests access only for the features below:'],
+        ['li', 'Camera — capture a new photo for editing.'],
+        ['li', 'Photo library / media — choose an existing photo to edit.'],
+        ['li', 'Photo library add / save — save exported images to your device gallery.'],
+        ['li', 'Advertising and app tracking — Google AdMob may use advertising identifiers to deliver, measure and limit ads or offer rewarded unlocks. On iOS, tracking occurs only if you allow it in Apple’s App Tracking Transparency prompt. You can change advertising identifier settings on your device.'],
+        ['li', 'Internet — load ads and optional font or store resources. Photo editing works offline.'],
+      ]},
+      { h: 'Photo metadata', body: [
+        ['p', 'Photos you choose may contain EXIF information such as camera model, timestamp or GPS location. Lumina does not collect or transmit this metadata to Benzene Studio. You can enable “Strip EXIF & Location” in Settings → Export / Experience to remove embedded camera and location metadata from exported images before saving or sharing.'],
+      ]},
+      { h: 'Information Benzene Studio receives', body: [
+        ['p', 'We do not directly collect your name, email address, phone number, contacts, precise location, payment card details, photos or account credentials. If you email support, we receive the information you choose to include and use it to respond to your request.'],
+      ]},
+      { h: 'Third-party services and advertising', body: [
+        ['p', 'The free version displays ads through Google AdMob. Google may process advertising identifiers (IDFA on iOS if you allow tracking, or Advertising ID on Android), approximate location derived from IP address, device and operating system information, language, network status, ad interactions, and diagnostic or crash events. See Google’s privacy policy: https://policies.google.com/privacy and advertising policy: https://policies.google.com/technologies/ads.'],
+        ['p', 'Optional iOS subscriptions are processed by Apple through the App Store. Benzene Studio does not receive or store your payment card details. See Apple’s privacy policy: https://www.apple.com/legal/privacy/.'],
+        ['p', 'You can manage personalized ads in your device settings. Where required by law, Google’s User Messaging Platform requests consent before personalized ads are served.'],
+      ]},
+      { h: 'Sharing, retention and deletion', body: [
+        ['p', 'Benzene Studio does not sell personal information or share your photos with third parties. Ad partners process limited advertising and diagnostic information under their own policies. Since we do not store photos or maintain cloud accounts, you can remove app data by clearing the cache in Settings or uninstalling Lumina. Support emails are kept only as long as needed to handle your inquiry.'],
+      ]},
+      { h: 'Store privacy disclosures', body: [
+        ['p', 'Apple’s App Privacy information may identify device ID as data used for tracking when you authorize AdMob tracking. AdMob may process coarse location, advertising interactions, crash data and performance diagnostics that are not linked to you.'],
+        ['p', 'Google Play’s Data Safety information may disclose that the AdMob SDK collects and shares approximate location, device identifiers, app interactions and diagnostics for advertising, analytics, fraud prevention and stability. Photos and videos are not collected or shared by the developer.'],
+      ]},
+      { h: 'Security', body: [
+        ['p', 'Photo editing and project storage happen in the App’s local device sandbox, with the protections provided by iOS and Android. Network communication by third-party SDKs such as Google AdMob uses encrypted HTTPS/TLS transport.'],
+      ]},
+      { h: 'Your privacy rights', body: [
+        ['p', 'Depending on where you live, privacy laws may give you rights to access, correct, delete, restrict or object to processing of personal data, withdraw consent for personalized ads, or opt out of certain advertising. Manage data stored locally by deleting it or uninstalling Lumina. Manage AdMob preferences through device settings, consent prompts or Google’s privacy controls. You can also contact us using the address below.'],
+      ]},
+      { h: 'Children’s privacy', body: [
+        ['p', 'Lumina is not directed to children under 13, or the minimum age required in your jurisdiction. We do not knowingly collect personal information from children. If you believe a child has sent personal information in a support inquiry, contact us so we can delete it.'],
+      ]},
+      { h: 'Changes to this policy', body: [
+        ['p', 'We may update this policy to reflect App updates, new features or legal requirements. We will publish changes on this page and update the date above.'],
+      ]},
+    ],
+  },
   'quietlog': {
     updated: 'October 18, 2026',
     sections: [

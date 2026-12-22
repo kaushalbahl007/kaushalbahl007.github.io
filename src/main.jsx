@@ -82,6 +82,27 @@ const apps = [
     policyUrl:'https://kaushalbahl007.github.io/jyotish-privacy/',
   },
   {
+    id:'lumina', name:'Lumina Beauty Photo Editor', type:'Utility', tag:'Photo editor',
+    store:'both', appId:'6850825242', pkg:'com.studio.photo_editor_app',
+    email:'kaushalbahl007@gmail.com',
+    mark:'✦', color:'#d68ba7', accent:'red',
+    icon:'',
+    shots:[
+      '/shots/lumina/01_Hero_Edit_With_Light.jpg',
+      '/shots/lumina/02_AI_Beauty_Glam.jpg',
+      '/shots/lumina/03_Magic_Eraser.jpg',
+      '/shots/lumina/04_Neon_Wings.jpg',
+      '/shots/lumina/05_Cinema_Bokeh.jpg',
+      '/shots/lumina/06_AI_Neural_Cutout.jpg',
+      '/shots/lumina/07_Editorial_Collages.jpg',
+      '/shots/lumina/08_Color_Splash.jpg',
+      '/shots/lumina/09_Body_Ink_Studio.jpg',
+      '/shots/lumina/10_Art_Retro_Styles.jpg',
+    ],
+    description:'A beauty photo editor for filters, cutouts, retouching and portrait adjustments, with photo editing performed on your device.',
+    features:['On-device photo editing','No account or cloud photo uploads','Optional export metadata removal'],
+  },
+  {
     /* iOS-only. `store:'ios'` switches the badge and the id shown under it;
        appId is the numeric App Store id — fill it in once the listing is live. */
     id:'night-atlas', name:'Night Atlas', type:'Game', tag:'Word puzzle',
