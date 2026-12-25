@@ -2,6 +2,53 @@
    Play Store listing (kaushalbahl007.github.io/...). This text must stay aligned
    with what users see on Google Play — summarise it and the two fall out of sync. */
 export const policies = {
+  shiftpay: {
+    updated: 'December 26, 2026',
+    sections: [
+      { h: 'Overview', body: [
+        ['p', 'This privacy policy for ShiftPay: Rota & Overtime by Benzene Studio takes effect on December 26, 2026.'],
+        ['p', 'ShiftPay stores your work schedules, hours, pay rules, notes, payslip comparisons, leave balances and credentials on your device. You do not need an account. ShiftPay does not connect to your bank, and Benzene Studio does not operate a server that stores your schedule or pay records.'],
+      ]},
+      { h: 'Data Storage & Optional iCloud Sync', body: [
+        ['p', 'ShiftPay uses Apple system storage on your iPhone, iPad and optional paired Apple Watch. An app group container supports widgets and Watch updates.'],
+        ['p', 'If you enable iCloud sync, ShiftPay sends a copy of your records to your private iCloud database (iCloud.benzenestudio.shiftpay). The transfer is encrypted. Benzene Studio cannot access your private iCloud records. You can turn off sync in Settings → iCloud sync.'],
+      ]},
+      { h: 'Optional Device Permissions', body: [
+        ['p', 'ShiftPay requests permission only when you choose a feature that needs it.'],
+        ['li', 'Camera and photo library access lets you scan rotas and payslips. Apple Vision recognizes text locally. Images and PDFs are processed on your device and are never uploaded to ShiftPay servers.'],
+        ['li', 'Microphone and speech recognition access lets you dictate a shift and edit the draft. Speech is processed on your device where iOS supports it.'],
+        ['li', 'Calendar access lets you display personal events, review holidays, export shifts or publish busy times to a calendar you select.'],
+        ['li', 'Sleep before shifts requests read-only access to sleep data from Apple Health through HealthKit. ShiftPay displays sleep duration alongside your shifts. It never uploads, sells or shares HealthKit data with third parties or uses it for advertising or marketing.'],
+        ['li', 'Notifications provide optional local reminders for upcoming shifts, commutes, wake-up times, clocking out and expiring credentials.'],
+        ['li', 'Location access lets you set an optional arrival reminder. The reminder region stays in iOS notifications and is excluded from backups and iCloud sync.'],
+      ]},
+      { h: 'Local Diagnostics', body: [
+        ['p', 'ShiftPay counts how often you use certain features. You can see these totals in Settings → Local diagnostics. They contain no shift details, pay amounts, notes or identifiers and never leave your device.'],
+      ]},
+      { h: 'In-App Purchases & Subscriptions', body: [
+        ['p', 'Apple processes all ShiftPay Pro subscriptions and lifetime purchases through the App Store using StoreKit. ShiftPay does not receive or store your payment card details.'],
+      ]},
+      { h: 'Advertising (Free Version)', body: [
+        ['p', 'If advertising is enabled, the free version may display Google Mobile Ads (AdMob) banners on the Earnings screen. ShiftPay uses Apple consent controls and Google’s User Messaging Platform (UMP) where required by law.'],
+        ['li', 'ShiftPay does not send your shifts, wages, hours, notes, payslips or HealthKit data to Google.'],
+        ['li', 'Google may collect device and advertising identifiers and diagnostic data as described in', {href:'https://policies.google.com/privacy', label:'Google’s Privacy Policy'}],
+        ['li', 'Upgrading to ShiftPay Pro removes all ads.'],
+      ]},
+      { h: 'Exports, Backups & Sharing', body: [
+        ['p', 'You choose where to save or share JSON files, AES-256 encrypted backups, CSV files, PDFs, ICS calendar files and schedule images. The receiving app or service’s privacy practices apply to exported files.'],
+      ]},
+      { h: 'Data Retention & Deletion', body: [
+        ['p', 'Your records remain on your device until you delete them. To remove your private iCloud copy, choose Settings → iCloud sync → Remove iCloud copy while sync is enabled.'],
+        ['p', 'To erase local records, choose Settings → Data → Delete all data. This turns off sync and leaves any existing iCloud copy in place.'],
+      ]},
+      { h: 'Children’s Privacy', body: [
+        ['p', 'ShiftPay is intended for working adults and is not directed at children under 13. We do not knowingly collect personal information from children.'],
+      ]},
+      { h: 'Changes to This Policy', body: [
+        ['p', 'If we update this privacy policy, we will post the revised version here with an updated effective date.'],
+      ]},
+    ],
+  },
   'arrow-puzzle': {
     updated: 'July 12, 2026',
     sections: [

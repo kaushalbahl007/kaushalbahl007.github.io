@@ -136,6 +136,27 @@ const apps = [
     description:'High-precision decibel and SPL measurements, real-time frequency analysis (RTA), noise audits, and legal dispute documentation — processed 100% locally on-device.',
     features:['100% local on-device SPL & FFT analysis','Acoustic Camera HUD & dispute dossiers','Encrypted local database, zero accounts'],
   },
+  {
+    id:'shiftpay', name:'ShiftPay: Rota & Overtime', type:'Utility', tag:'Shift planner',
+    store:'ios', appId:'', pkg:'com.benzenestudio.shiftpay',
+    mark:'◷', color:'#00a67d', accent:'green', icon:'/icons/shiftpay.png',
+    shots:[
+      '/shots/shiftpay-1.webp','/shots/shiftpay-2.webp','/shots/shiftpay-3.webp','/shots/shiftpay-4.webp',
+      '/shots/shiftpay-5.webp','/shots/shiftpay-6.webp','/shots/shiftpay-7.webp','/shots/shiftpay-8.webp',
+    ],
+    shotAlt:[
+      'Shift calendar with color-coded rotations','Estimated earnings and overtime before payday',
+      'Timesheet comparing recorded and planned hours','On-device rota scanner for camera, photos and PDFs',
+      'Timesheet report ready to export as a PDF','Payslip comparison with optional line items',
+      'Annual earnings, hours and mileage summary','Shift calendar in dark mode',
+    ],
+    description:'Plan your shifts, track overtime and compare estimated earnings with your payslip. Work offline without an account.',
+    features:['Scan rotas or add shifts by voice','Apply pay rules and overtime rates','Sync schedules through your private iCloud database'],
+    faq:[
+      ['Can I move my schedule to another device?', 'Enable iCloud sync on each device using the same iCloud account, or export a backup and import it on the other device.'],
+      ['Can I use ShiftPay offline?', 'You can plan shifts and estimate earnings offline. iCloud sync and App Store purchases need an internet connection.'],
+    ],
+  },
 ]
 
 const SUPPORT_EMAIL = 'kaushalbahl007@gmail.com'
@@ -545,7 +566,7 @@ function AppPage(){
         <div className="screen-row">
           {app.shots.map((src,n)=>
             <Rise delay={n*.1} className="phone-screen" key={src}>
-              <img src={src} alt={`${app.name} screenshot ${n+1}`} loading="lazy" decoding="async"/>
+              <img src={src} alt={app.shotAlt?.[n] ?? `${app.name} screenshot ${n+1}`} loading="lazy" decoding="async"/>
             </Rise>
           )}
         </div>
@@ -594,10 +615,10 @@ function Support({privacy=false}){
           {policy.sections.map((sec,si)=>{
             const blocks = []
             let list = null
-            sec.body.forEach(([kind,text],bi)=>{
+            sec.body.forEach(([kind,text,link],bi)=>{
               if(kind === 'li'){
                 if(!list){ list = []; blocks.push({t:'ul', items:list}) }
-                list.push(<li key={bi}>{text}</li>)
+                list.push(<li key={bi}>{text}{link && <> <a href={link.href}>{link.label}</a>.</>}</li>)
               } else if(kind === 'lab'){
                 list = null
                 blocks.push({t:'p', node:<h4 className="policy-sub" key={bi}>{text}</h4>})
@@ -608,7 +629,7 @@ function Support({privacy=false}){
             })
             return (
               <React.Fragment key={si}>
-                {si > 0 && <h3>{sec.h}</h3>}
+                {(si > 0 || sec.h !== 'Privacy Policy') && <h3>{sec.h}</h3>}
                 {blocks.map((b,i)=> b.t === 'ul'
                   ? <ul className="policy-list" key={i}>{b.items}</ul>
                   : b.node)}
@@ -627,8 +648,12 @@ function Support({privacy=false}){
           <h2>Common questions</h2>
           <div className="faq">
             <details open><summary>How do I report a problem?<b>+</b></summary><p>Email us with the app name, your device model, and a brief description of what happened.</p></details>
+            {app.faq ? app.faq.map(([question,answer])=>
+              <details key={question}><summary>{question}<b>+</b></summary><p>{answer}</p></details>
+            ) : <>
             <details><summary>Can I restore my progress?<b>+</b></summary><p>Progress in {app.name} is stored locally on your device, so it does not transfer between devices and is removed if you uninstall the app.</p></details>
             <details><summary>Does the app require internet access?<b>+</b></summary><p>Most Benzene Studio games play fully offline. A connection is only needed to serve ads or download updates.</p></details>
+            </>}
           </div>
           <p className="support-email">Still need help? <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL} ↗</a></p>
           <p className="policy-source"><Link to={`/privacy/${app.id}`}>Read the {app.name} privacy policy →</Link></p>
