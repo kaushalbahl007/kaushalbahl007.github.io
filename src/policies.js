@@ -2,6 +2,38 @@
    Play Store listing (kaushalbahl007.github.io/...). This text must stay aligned
    with what users see on Google Play — summarise it and the two fall out of sync. */
 export const policies = {
+  mileagepro: {
+    updated: 'December 28, 2026',
+    sections: [
+      { h: 'Overview', body: [
+        ['p', "MileagePro is a local-first, offline-first mileage and expense tracker. We do not require an account, run ads, sell personal data, or operate servers that store your trips, receipts, or financial records."],
+      ]},
+      { h: 'Information Stored on Your Device', body: [
+        ['p', "All trip logs, GPS routes, expenses, receipt images, OCR text, vehicles, clients, and tax settings are stored locally inside the app sandbox using SwiftData and iOS file protection. Data only leaves your device if you explicitly export reports, share an encrypted .mpbackup archive, or use Apple Maps features."],
+      ]},
+      { h: 'Device Permissions', body: [
+        ['p', "Permissions are requested only when relevant: Location (for GPS tracking and the Locate map), Motion & Fitness (optional drive-start accuracy), Camera (on-device receipt/odometer OCR), Calendars (local read-only meeting matching), Bluetooth (optional car beacon vehicle detection), Face ID (optional App Lock), and Notifications (local reminders). You can change any permission anytime in iOS Settings."],
+        ['p', "Always location access is optional and lets automatic trip detection work while your screen is locked."],
+      ]},
+      { h: 'Apple Services', body: [
+        ['p', "Map tiles, driving directions, and address lookups are fulfilled directly by Apple Maps under Apple's Privacy Policy. Optional Pro subscriptions and lifetime purchases are processed solely by Apple via StoreKit 2. Paired Apple Watch sync uses local WatchConnectivity."],
+        ['p', "The optional Home Screen widget reads a summary stored locally in a shared app container."],
+      ]},
+      { h: 'Security & Backups', body: [
+        ['p', "Optional backups (.mpbackup) are encrypted on-device with standard Apple CryptoKit AES-GCM using a password you choose. Privacy Zones let you redact sensitive coordinates from shared exports."],
+      ]},
+      { h: 'Your Privacy Rights', body: [
+        ['p', "Because all data stays on your device, you have full control to view, edit, export, or permanently delete your records directly in MileagePro, or remove them completely by uninstalling the app. For GDPR, UK GDPR, CCPA/CPRA, and similar laws, no developer-side sale or sharing occurs."],
+        ['p', "Data stays on your device until you delete it or uninstall the app. Deleted items remain in the in-app Trash only until permanently cleared."],
+      ]},
+      { h: 'Children’s Privacy', body: [
+        ['p', "MileagePro is not directed to children under 13 (or the minimum age required in your jurisdiction) and does not knowingly collect personal data from children."],
+      ]},
+      { h: 'Changes to This Policy', body: [
+        ['p', "We may update this policy when features or legal requirements change. Updates will be reflected by the lastUpdated date above."],
+      ]},
+    ],
+  },
   shiftpay: {
     updated: 'December 26, 2026',
     sections: [

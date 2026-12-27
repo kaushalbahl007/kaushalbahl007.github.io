@@ -157,6 +157,35 @@ const apps = [
       ['Can I use ShiftPay offline?', 'You can plan shifts and estimate earnings offline. iCloud sync and App Store purchases need an internet connection.'],
     ],
   },
+  {
+    id:'mileagepro', name:'MileagePro', type:'Utility', tag:'Mileage tracker',
+    store:'ios', appId:'', pkg:'com.benzenestudio.mileagepro',
+    mark:'↝', color:'#008579', accent:'green', icon:'/icons/mileagepro.png',
+    shots:[
+      '/shots/mileagepro-01.webp','/shots/mileagepro-02.webp','/shots/mileagepro-03.webp',
+      '/shots/mileagepro-04.webp','/shots/mileagepro-05.webp','/shots/mileagepro-06.webp',
+      '/shots/mileagepro-07.webp','/shots/mileagepro-08.webp','/shots/mileagepro-09.webp',
+      '/shots/mileagepro-10.webp',
+    ],
+    shotAlt:[
+      'MileagePro dashboard with business miles and estimated deductions',
+      'Quick Review map with personal, commute and business choices',
+      'Tax Audit Center flagging missing receipts and unclassified trips',
+      'Report showing mileage, income and expenses',
+      'Searchable trip log with distance and purpose',
+      'Mileage Guardian checking GPS and odometer gaps',
+      'Driver earnings per hour and break-even cost per mile',
+      'Getting started with private, offline mileage tracking',
+      'Tools for shifts, vehicles, saved places and tracking rules',
+      'Expense log with fuel, parking and toll receipts',
+    ],
+    description:'Track drives automatically, sort business and personal trips with a swipe, and scan receipts offline. Your records stay on your iPhone by default.',
+    features:['Check for missed trips and gaps in GPS records','See what you earn per mile and per hour','Preview and export PDF, CSV, ZIP and GPX reports'],
+    faq:[
+      ['How do I record drives automatically?', 'Enable automatic trip detection in MileagePro and set Location access to Always in iOS Settings so recording can continue with the screen locked.'],
+      ['How do I move my records to another device?', 'Create an encrypted .mpbackup file and keep it and your password safe. MileagePro has no server copy of your records.'],
+    ],
+  },
 ]
 
 const SUPPORT_EMAIL = 'kaushalbahl007@gmail.com'
@@ -563,9 +592,9 @@ function AppPage(){
           <p className="eyebrow">A closer look</p>
           <h2>Made to feel right.</h2>
         </Rise>
-        <div className="screen-row">
+        <div className="screen-row" role="region" aria-label={`${app.name} screenshots`} tabIndex={0}>
           {app.shots.map((src,n)=>
-            <Rise delay={n*.1} className="phone-screen" key={src}>
+            <Rise delay={Math.min(n,3)*.1} className="phone-screen" key={src}>
               <img src={src} alt={app.shotAlt?.[n] ?? `${app.name} screenshot ${n+1}`} loading="lazy" decoding="async"/>
             </Rise>
           )}
