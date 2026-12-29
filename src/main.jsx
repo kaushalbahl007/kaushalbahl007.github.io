@@ -2,6 +2,7 @@ import React, { useState, useEffect, useRef } from 'react'
 import { createRoot } from 'react-dom/client'
 import { AnimatePresence, motion } from 'framer-motion'
 import { BrowserRouter, Link, NavLink, Route, Routes, useParams, useLocation } from 'react-router-dom'
+import { SUPPORT_EMAIL } from './contact'
 import { policies } from './policies'
 import './styles.css'
 
@@ -84,7 +85,6 @@ const apps = [
   {
     id:'lumina', name:'Lumina Beauty Photo Editor', type:'Utility', tag:'Photo editor',
     store:'both', appId:'6850825242', pkg:'com.studio.photo_editor_app',
-    email:'kaushalbahl007@gmail.com',
     mark:'✦', color:'#d68ba7', accent:'red',
     icon:'/icons/lumina.png',
     shots:[
@@ -129,7 +129,6 @@ const apps = [
        appId is the numeric App Store id — fill it in once the listing is live. */
     id:'quietlog', name:'QuietLog: Decibel & Noise Meter', type:'Utility', tag:'Decibel & noise meter',
     store:'ios', appId:'', pkg:'com.benzenestudio.quietlog',
-    email:'kaushalbahl007@gmail.com',
     mark:'∿', color:'#00e5a3', accent:'green',
     icon:'/icons/quietlog.png',
     shots:['/shots/quietlog-1.png','/shots/quietlog-2.png','/shots/quietlog-3.png','/shots/quietlog-4.png','/shots/quietlog-5.png'],
@@ -189,7 +188,6 @@ const apps = [
   {
     id:'cutbench', name:'CutBench: Cut List Planner', type:'Utility', tag:'Woodworking',
     store:'ios', appId:'6853798406', pkg:'com.benzenestudio.cutbench',
-    email:'support@benzenestudio.com',
     mark:'C', color:'#194c40', accent:'green', icon:'/icons/cutbench.png',
     shots:Array.from({length:10}, (_,i)=>`/shots/cutbench-${String(i+1).padStart(2,'0')}.webp`),
     shotAlt:[
@@ -214,7 +212,6 @@ const apps = [
   },
 ]
 
-const SUPPORT_EMAIL = 'kaushalbahl007@gmail.com'
 /* Links to a published listing — the developer profile URL isn't a stable/known id. */
 const PLAY_DEV = PLAY + apps[0].pkg
 
@@ -666,7 +663,6 @@ function Support({privacy=false}){
             <div><span>Package</span><strong>{app.pkg}</strong></div>
             <div><span>Last updated</span><strong>{policy.updated}</strong></div>
           </div>
-          {/* Rendered verbatim from the published policy — see src/policies.js */}
           {policy.sections.map((sec,si)=>{
             const blocks = []
             let list = null
@@ -695,7 +691,7 @@ function Support({privacy=false}){
             <h3>Contact</h3>
             <p>
               For privacy questions or data-deletion requests relating to {app.name}, email{' '}
-              <a href={`mailto:${app.email || SUPPORT_EMAIL}`}>{app.email || SUPPORT_EMAIL}</a>.
+              <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a>.
             </p>
           </>}
           {app.policyUrl && <p className="policy-source">
@@ -712,7 +708,7 @@ function Support({privacy=false}){
             <details><summary>Does the app require internet access?<b>+</b></summary><p>Most Benzene Studio games play fully offline. A connection is only needed to serve ads or download updates.</p></details>
             </>}
           </div>
-          <p className="support-email">Still need help? <a href={`mailto:${app.email || SUPPORT_EMAIL}`}>{app.email || SUPPORT_EMAIL} ↗</a></p>
+          <p className="support-email">Still need help? <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL} ↗</a></p>
           <p className="policy-source"><Link to={`/privacy/${app.id}`}>Read the {app.name} privacy policy →</Link></p>
         </>}
       </motion.section>

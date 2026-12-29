@@ -1,6 +1,7 @@
-/* Privacy policies imported VERBATIM from the published documents behind each
-   Play Store listing (kaushalbahl007.github.io/...). This text must stay aligned
-   with what users see on Google Play — summarise it and the two fall out of sync. */
+import { SUPPORT_EMAIL } from './contact'
+
+/* Keep imported policy wording aligned with the original documents.
+   All contact addresses use the studio's shared support inbox. */
 export const policies = {
   cutbench: {
     includesContact: true,
@@ -45,7 +46,7 @@ export const policies = {
         ['p', "If future updates introduce new online features or change how data is handled, we will update this Privacy Policy, revise the \"lastUpdated\" date above, and update our App Store privacy disclosures before release."],
       ]},
       { h: "10. Contact Us", body: [
-        ['p', "If you have questions about this Privacy Policy, contact Benzene Studio at support@benzenestudio.com."],
+        ['p', `If you have questions about this Privacy Policy, contact Benzene Studio at ${SUPPORT_EMAIL}.`],
       ]},
     ],
   },
@@ -163,7 +164,7 @@ export const policies = {
       ]},
       { h: 'Contact', body: [
         ['p', 'If you have any questions about this Privacy Policy, contact us:'],
-        ['p', 'kaushalbahl007@email.com © 2026 Arrows Puzzle Escape. All rights reserved.'],
+        ['p', `${SUPPORT_EMAIL} © 2026 Arrows Puzzle Escape. All rights reserved.`],
       ]},
     ],
   },
@@ -213,7 +214,7 @@ export const policies = {
       ]},
       { h: 'Contact Us', body: [
         ['p', 'App: Flowpath Developer: Flowpath Games Email:'],
-        ['p', 'flowpathgame@gmail.com kaushalbahl007@gmail.com © 2026 Flowpath Games. All rights reserved.'],
+        ['p', `${SUPPORT_EMAIL} © 2026 Flowpath Games. All rights reserved.`],
       ]},
     ],
   },
@@ -256,7 +257,7 @@ export const policies = {
       { h: 'Contact Us', body: [
         ['p', 'If you have any questions or concerns regarding this Privacy Policy, please contact us:'],
         ['p', 'Email:'],
-        ['p', 'kaushalbahl007@gmail.com © 2026 Ludo Indian Edition. All Rights Reserved.'],
+        ['p', `${SUPPORT_EMAIL} © 2026 Ludo Indian Edition. All Rights Reserved.`],
       ]},
     ],
   },
@@ -350,7 +351,7 @@ export const policies = {
       ]},
       { h: 'Questions or Concerns?', body: [
         ['p', 'If you have any questions about this Privacy Policy or our data practices, please contact us.'],
-        ['p', 'kaushalbahl007@gmail.com Benzene Studio · Block Burst · We aim to respond within 48 hours Block Burst — Privacy Policy · Effective May 15, 2026 © 2026 Benzene Studio. All rights reserved.'],
+        ['p', `${SUPPORT_EMAIL} Benzene Studio · Block Burst · We aim to respond within 48 hours Block Burst — Privacy Policy · Effective May 15, 2026 © 2026 Benzene Studio. All rights reserved.`],
         ['p', 'This policy applies to the Android version of Block Burst available on Google Play.'],
       ]},
     ],
@@ -433,7 +434,7 @@ export const policies = {
       ]},
       { h: 'Contact Us', body: [
         ['p', 'If you have any questions, concerns, or requests regarding this Privacy Policy, please don\'t hesitate to reach out:'],
-        ['p', '‍ Kaushal Kumar kaushalbahl007@gmail.com com.tubesort.puzzle · Tube Sort Puzzle © 2026 Tube Sort Puzzle · All rights reserved This privacy policy applies solely to the Tube Sort Puzzle application.'],
+        ['p', `‍ Kaushal Kumar ${SUPPORT_EMAIL} com.tubesort.puzzle · Tube Sort Puzzle © 2026 Tube Sort Puzzle · All rights reserved This privacy policy applies solely to the Tube Sort Puzzle application.`],
         ['p', 'Package: com.tubesort.puzzle'],
       ]},
     ],
@@ -530,7 +531,7 @@ export const policies = {
         ['p', 'If you have any questions, concerns, or requests regarding this Privacy Policy or your data, please do not hesitate to reach out. We aim to respond within 48 hours.'],
       ]},
       { h: 'SNAKE TANGLE SUPPORT', body: [
-        ['p', 'Questions about privacy, data deletion, or policy clarification myselfkaushal.kumar@gmail.com ⏱ Response Time We typically respond to privacy inquiries within 48 hours on business days.'],
+        ['p', `Questions about privacy, data deletion, or policy clarification ${SUPPORT_EMAIL} ⏱ Response Time We typically respond to privacy inquiries within 48 hours on business days.`],
         ['p', 'Jurisdiction This app is developed and operated from India. By using the app, you consent to your data being processed in accordance with Indian data protection laws, as well as GDPR and CCPA where applicable.'],
         ['lab', 'SNAKE TANGLE Privacy'],
         ['p', 'Policy · Version 1.0 · May 2026 © 2026 Snake Tangle. All rights reserved.'],
@@ -612,7 +613,7 @@ export const policies = {
       ]},
       { h: 'Contact Us', body: [
         ['p', 'If you have questions about this Privacy Policy or how DocSnap handles your data, contact us at:'],
-        ['p', 'Email: kaushal.kumar@gmail.com DocSnap — PDF Scanner & Editor · This policy applies to the DocSnap mobile application. © 2026 DocSnap. All rights reserved.'],
+        ['p', `Email: ${SUPPORT_EMAIL} DocSnap — PDF Scanner & Editor · This policy applies to the DocSnap mobile application. © 2026 DocSnap. All rights reserved.`],
       ]},
     ],
   },
@@ -889,7 +890,7 @@ export const policies = {
       { h: '9. Contact Us', body: [
         ['p', 'If you have any questions, concerns, or requests regarding this Privacy Policy, please contact us:'],
         ['li', 'Developer: Benzene Studio'],
-        ['li', 'Email: kaushalbahl007@gmail.com'],
+        ['li', `Email: ${SUPPORT_EMAIL}`],
         ['li', 'Website: https://benzenestudio.com'],
       ]},
     ],
