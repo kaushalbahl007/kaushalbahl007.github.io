@@ -186,6 +186,32 @@ const apps = [
       ['How do I move my records to another device?', 'Create an encrypted .mpbackup file and keep it and your password safe. MileagePro has no server copy of your records.'],
     ],
   },
+  {
+    id:'cutbench', name:'CutBench: Cut List Planner', type:'Utility', tag:'Woodworking',
+    store:'ios', appId:'6853798406', pkg:'com.benzenestudio.cutbench',
+    email:'support@benzenestudio.com',
+    mark:'C', color:'#194c40', accent:'green', icon:'/icons/cutbench.png',
+    shots:Array.from({length:10}, (_,i)=>`/shots/cutbench-${String(i+1).padStart(2,'0')}.webp`),
+    shotAlt:[
+      'CutBench home screen with recent projects and a wardrobe build in progress',
+      'Plywood layout showing six parts, reusable offcuts and scrap',
+      'Cut guide with a 900 mm measurement and the saw line highlighted',
+      'Printable sheet showing the first two rough cuts for a panel saw',
+      '3D wardrobe with open doors and drawers, ready to preview in AR',
+      'Cut Studio showing the same plywood layout in 2D and 3D',
+      'L-shaped kitchen design with cabinet finishes and hardware costs',
+      'Cut list with available plywood sheets and a QR stock label',
+      'PDF client quote with materials, tax and total cost',
+      'Curved CNC toolpath preview and offline wood species guide',
+    ],
+    description:'Turn your parts list into a cutting plan for sheets and boards. See which offcuts you can reuse, preview the build in 3D and follow each cut offline on iPhone or iPad.',
+    features:['Plan cuts around blade width and grain direction','Preview furniture at full size in AR','Print QR labels and share PDF quotes with clients'],
+    faq:[
+      ['Can I work offline?', 'Yes. You can plan projects and follow cut guides without an account or internet connection. Apple may need a connection for voice commands, depending on your device and settings.'],
+      ['How do I take a plan to the lumber yard?', 'Open the store cut sheet and print or share the PDF. It shows the first rough cuts for the panel saw.'],
+      ['How do I back up my projects?', 'Turn on private iCloud sync or save a backup to a folder in Files. If you encrypt a backup, keep the password safe. Benzene Studio cannot recover it.'],
+    ],
+  },
 ]
 
 const SUPPORT_EMAIL = 'kaushalbahl007@gmail.com'
@@ -665,11 +691,13 @@ function Support({privacy=false}){
               </React.Fragment>
             )
           })}
-          <h3>Contact</h3>
-          <p>
-            For privacy questions or data-deletion requests relating to {app.name}, email{' '}
-            <a href={`mailto:${app.email || SUPPORT_EMAIL}`}>{app.email || SUPPORT_EMAIL}</a>.
-          </p>
+          {!policy.includesContact && <>
+            <h3>Contact</h3>
+            <p>
+              For privacy questions or data-deletion requests relating to {app.name}, email{' '}
+              <a href={`mailto:${app.email || SUPPORT_EMAIL}`}>{app.email || SUPPORT_EMAIL}</a>.
+            </p>
+          </>}
           {app.policyUrl && <p className="policy-source">
             <a href={app.policyUrl} target="_blank" rel="noopener noreferrer">View the original published policy ↗</a>
           </p>}
@@ -684,7 +712,7 @@ function Support({privacy=false}){
             <details><summary>Does the app require internet access?<b>+</b></summary><p>Most Benzene Studio games play fully offline. A connection is only needed to serve ads or download updates.</p></details>
             </>}
           </div>
-          <p className="support-email">Still need help? <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL} ↗</a></p>
+          <p className="support-email">Still need help? <a href={`mailto:${app.email || SUPPORT_EMAIL}`}>{app.email || SUPPORT_EMAIL} ↗</a></p>
           <p className="policy-source"><Link to={`/privacy/${app.id}`}>Read the {app.name} privacy policy →</Link></p>
         </>}
       </motion.section>

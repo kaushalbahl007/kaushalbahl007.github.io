@@ -2,6 +2,53 @@
    Play Store listing (kaushalbahl007.github.io/...). This text must stay aligned
    with what users see on Google Play — summarise it and the two fall out of sync. */
 export const policies = {
+  cutbench: {
+    includesContact: true,
+    updated: 'December 30, 2026',
+    sections: [
+      { h: "1. Overview", body: [
+        ['p', "This Privacy Policy explains how CutBench: Cut List Planner (\"CutBench\", \"we\", \"our\") handles information when you use our iOS and iPadOS application. CutBench is designed to work completely offline without requiring user registration or accounts."],
+      ]},
+      { h: "2. Data We Collect", body: [
+        ['p', "We do not collect, sell, rent, or transmit personal data to Benzene Studio servers or third-party advertising or analytics networks. CutBench contains no third-party ad SDKs, behavioral analytics SDKs, or cross-app tracking."],
+      ]},
+      { h: "3. Data Stored Locally on Your Device", body: [
+        ['p', "All workshop data you create is stored locally on your device using Apple SwiftData and UserDefaults, including:"],
+        ['li', "Projects, cut lists, part dimensions, joinery/room configurations, and optimization results"],
+        ['li', "Stock inventory, reusable offcuts, suppliers, unit costs, and QR label IDs"],
+        ['li', "Client quote details, shop name, tax/deposit percentages, notes, and attached project/receipt photos"],
+        ['li', "App preferences (metric/imperial units, blade kerf, currency, and Workshop Mode timer state)"],
+      ]},
+      { h: "4. Device Permissions (Optional)", body: [
+        ['p', "CutBench only requests device permissions when you actively use the related feature. You can revoke any permission at any time in iOS Settings."],
+        ['li', "Camera (NSCameraUsageDescription) \u2014 Used locally to scan handwritten or printed cut lists (OCR), scan CutBench QR stock labels, measure material, and preview 3D furniture and rooms in Augmented Reality (AR)."],
+        ['li', "Microphone (NSMicrophoneUsageDescription) \u2014 Used only while Workshop Mode / Cut Guide voice control is active to listen for hands-free cutting commands. Audio recordings are not saved or sent to us."],
+        ['li', "Speech Recognition (NSSpeechRecognitionUsageDescription) \u2014 Uses Apple's Speech framework to recognize commands such as \"Next cut\", \"Mark done\", and \"Fence size\". Depending on your iOS device and settings, Apple may process speech on-device or via Apple's speech servers under Apple's Privacy Policy."],
+      ]},
+      { h: "5. Optional iCloud Sync, Folder Sync & Backups", body: [
+        ['p', "If you choose to enable optional sync or export backups:"],
+        ['li', "Manual folder sync writes your saved project file (CutBenchProjects.json) only to the folder you select in the Files app."],
+        ['li', "Optional private iCloud sync (CloudKit) stores records exclusively in your personal Apple iCloud private database. We cannot read or access your private iCloud container."],
+        ['li', "Exported backups may optionally be encrypted with a password you choose. Because we do not store your password, lost passwords cannot be recovered by us."],
+        ['li', "Exported PDFs, CSVs, DXF files, USDZ 3D models, and quotes are shared only when you explicitly use the system share sheet, Print, or Files dialog."],
+      ]},
+      { h: "6. In-App Purchases & Subscriptions", body: [
+        ['p', "If you purchase optional Pro features or subscriptions, payments and renewals are processed exclusively by Apple via StoreKit / the App Store. We never receive or store your credit card number, bank details, or billing address. A local boolean entitlement state is cached on device so paid features work offline."],
+      ]},
+      { h: "7. Data Retention & Deletion", body: [
+        ['p', "Because we do not host your data on our servers, you retain full control over it. You can edit or delete individual projects, stock items, attachments, and quotes inside the app at any time. Deleting CutBench removes all locally stored app data from your device (iCloud Drive files and private CloudKit records can be deleted from iCloud / Files settings)."],
+      ]},
+      { h: "8. Children's Privacy", body: [
+        ['p', "CutBench does not knowingly collect personal information from children or anyone under 13, as the app does not collect personal information from users at all."],
+      ]},
+      { h: "9. Changes to This Policy", body: [
+        ['p', "If future updates introduce new online features or change how data is handled, we will update this Privacy Policy, revise the \"lastUpdated\" date above, and update our App Store privacy disclosures before release."],
+      ]},
+      { h: "10. Contact Us", body: [
+        ['p', "If you have questions about this Privacy Policy, contact Benzene Studio at support@benzenestudio.com."],
+      ]},
+    ],
+  },
   mileagepro: {
     updated: 'December 28, 2026',
     sections: [
